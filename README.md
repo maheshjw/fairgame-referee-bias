@@ -47,11 +47,6 @@ match data from 14 core leagues from the 2012/13 season on.
 2. Run **Restart & Run All** from the top, so the shared setup cell loads every table once.
 3. Python libraries used: pandas, NumPy, matplotlib, scikit-learn, SciPy, PySpark.
 
-## AI use
-
-Team members used Claude (Anthropic) as an assistant for code, understanding methods and drafting text.
-Each owner's use is listed in the AI disclosure section of the main notebook.
-
 ## Notes
 
 - Results describe patterns in the data. They do not prove referee bias.
